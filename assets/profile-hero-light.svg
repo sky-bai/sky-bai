@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" role="img" aria-labelledby="hero-title hero-desc">
+  <title id="hero-title">Sky Bai, building systems and turning ideas into experiments</title>
+  <desc id="hero-desc">A flowing path moves through layered contours toward illuminated nodes.</desc>
+  <defs>
+    <linearGradient id="light-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f8f4e9"/>
+      <stop offset=".55" stop-color="#eef1e8"/>
+      <stop offset="1" stop-color="#e5ece3"/>
+    </linearGradient>
+    <radialGradient id="light-haze" cx="82%" cy="22%" r="62%">
+      <stop offset="0" stop-color="#e7b75b" stop-opacity=".34"/>
+      <stop offset=".5" stop-color="#b8c8a2" stop-opacity=".12"/>
+      <stop offset="1" stop-color="#b8c8a2" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="light-route" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#25493d" stop-opacity=".08"/>
+      <stop offset=".45" stop-color="#365f50" stop-opacity=".72"/>
+      <stop offset="1" stop-color="#c2862e" stop-opacity=".86"/>
+    </linearGradient>
+    <filter id="light-glow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="7"/>
+    </filter>
+    <clipPath id="light-frame">
+      <rect width="1200" height="400" rx="28"/>
+    </clipPath>
+    <style>
+      .route { stroke-dasharray: 14 15; animation: route-flow 14s linear infinite; }
+      .node { transform-box: fill-box; transform-origin: center; animation: node-breathe 5.5s ease-in-out infinite; }
+      .node-b { animation-delay: -1.8s; }
+      .node-c { animation-delay: -3.6s; }
+      .drift-a { animation: drift-a 10s ease-in-out infinite alternate; }
+      .drift-b { animation: drift-b 12s ease-in-out infinite alternate; }
+      @keyframes route-flow { to { stroke-dashoffset: -290; } }
+      @keyframes node-breathe { 0%, 100% { transform: scale(.9); opacity: .62; } 50% { transform: scale(1.16); opacity: 1; } }
+      @keyframes drift-a { from { transform: translate(-3px, 2px); } to { transform: translate(8px, -8px); } }
+      @keyframes drift-b { from { transform: translate(4px, -3px); } to { transform: translate(-9px, 7px); } }
+      @media (prefers-reduced-motion: reduce) {
+        .route, .node, .drift-a, .drift-b { animation: none; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#light-frame)">
+    <rect width="1200" height="400" fill="url(#light-bg)"/>
+    <rect width="1200" height="400" fill="url(#light-haze)"/>
+
+    <g fill="none" stroke="#315e4e" stroke-opacity=".1" stroke-width="1">
+      <path d="M 700 46 C 790 14 900 -10 1012 18 S 1158 78 1230 42"/>
+      <path d="M 662 75 C 766 38 879 20 980 48 S 1130 108 1232 72"/>
+      <path d="M 628 106 C 746 66 860 55 958 78 S 1102 136 1226 103"/>
+      <path d="M 586 140 C 708 98 824 90 928 108 S 1084 166 1212 137"/>
+      <path d="M 542 176 C 675 136 798 127 902 145 S 1066 200 1198 174"/>
+      <path d="M 500 214 C 636 174 766 165 878 183 S 1044 235 1182 214"/>
+      <path d="M 462 253 C 600 215 738 206 850 224 S 1020 273 1160 256"/>
+      <path d="M 424 294 C 566 258 707 251 822 268 S 994 313 1134 302"/>
+      <path d="M 390 337 C 532 305 676 299 796 316 S 968 358 1108 351"/>
+    </g>
+
+    <g fill="none" stroke="#315e4e" stroke-opacity=".16" stroke-width="1">
+      <path d="M 0 74H1200M0 151H1200M0 228H1200M0 305H1200"/>
+      <path d="M 88 0V400M 250 0V400M 412 0V400M 574 0V400M 736 0V400M 898 0V400M 1060 0V400"/>
+    </g>
+
+    <path class="route" d="M 740 316 C 808 291 829 244 876 218 C 923 192 955 181 1006 155 C 1055 129 1080 104 1121 82"
+          fill="none" stroke="url(#light-route)" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M 740 316 C 808 291 829 244 876 218 C 923 192 955 181 1006 155 C 1055 129 1080 104 1121 82"
+          fill="none" stroke="#c48b36" stroke-opacity=".16" stroke-width="12" filter="url(#light-glow)"/>
+
+    <g>
+      <circle class="node node-a" cx="876" cy="218" r="15" fill="#d4a452" fill-opacity=".18" filter="url(#light-glow)"/>
+      <circle cx="876" cy="218" r="5.5" fill="#c18a35"/>
+      <circle class="node node-b" cx="1006" cy="155" r="13" fill="#d4a452" fill-opacity=".2" filter="url(#light-glow)"/>
+      <circle cx="1006" cy="155" r="4.5" fill="#cc9840"/>
+      <circle class="node node-c" cx="1121" cy="82" r="10" fill="#d4a452" fill-opacity=".22" filter="url(#light-glow)"/>
+      <circle cx="1121" cy="82" r="3.5" fill="#bd8530"/>
+    </g>
+
+    <g fill="#c18a35">
+      <circle class="drift-a" cx="802" cy="120" r="2.2" fill-opacity=".45"/>
+      <circle class="drift-b" cx="947" cy="86" r="1.8" fill-opacity=".35"/>
+      <circle class="drift-a" cx="1084" cy="222" r="2.1" fill-opacity=".38"/>
+      <circle class="drift-b" cx="1144" cy="288" r="1.5" fill-opacity=".28"/>
+      <circle class="drift-a" cx="772" cy="260" r="1.4" fill-opacity=".4"/>
+    </g>
+
+    <g font-family="Menlo, Consolas, monospace">
+      <text x="72" y="64" fill="#315e4e" fill-opacity=".62" font-size="15" letter-spacing="4">WIND TRACE / 风径</text>
+      <text x="1128" y="64" fill="#315e4e" fill-opacity=".48" font-size="13" letter-spacing="2" text-anchor="end">BUILD · OBSERVE · REVIEW</text>
+    </g>
+
+    <g font-family="'Avenir Next', 'Segoe UI', sans-serif">
+      <text x="70" y="164" fill="#132c24" font-size="76" font-weight="700" letter-spacing="-2">SKY BAI</text>
+      <text x="72" y="217" fill="#284b3f" font-size="27" font-weight="500" letter-spacing=".2">Systems, edge experiments, and field notes.</text>
+      <text x="72" y="266" fill="#3d5c50" fill-opacity=".88" font-family="'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="23" font-weight="400">把复杂系统拆成路径，把想法变成可以运行的实验。</text>
+    </g>
+
+    <g transform="translate(72 333)">
+      <rect width="170" height="34" rx="17" fill="#17372d" fill-opacity=".07" stroke="#315e4e" stroke-opacity=".16"/>
+      <circle cx="18" cy="17" r="3.5" fill="#c18a35"/>
+      <text x="31" y="22" fill="#315e4e" font-family="Menlo, Consolas, monospace" font-size="12" letter-spacing="1.2">OPEN TO BUILD</text>
+    </g>
+
+    <path d="M 1040 326 C 1090 300 1119 280 1162 250" fill="none" stroke="#c18a35" stroke-opacity=".35" stroke-width="1" stroke-linecap="round"/>
+    <circle cx="1040" cy="326" r="3" fill="#c18a35"/>
+    <circle cx="1162" cy="250" r="3" fill="#c18a35"/>
+  </g>
+</svg>
