@@ -1,8 +1,8 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sky-bai/sky-bai/main/assets/profile-hero-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sky-bai/sky-bai/main/assets/profile-hero-light.svg">
-    <img src="https://raw.githubusercontent.com/sky-bai/sky-bai/main/assets/profile-hero-light.svg" alt="Sky Bai — systems, edge experiments and field notes" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sky-bai/sky-bai/main/assets/profile-hero-dark.svg?v=2">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sky-bai/sky-bai/main/assets/profile-hero-light.svg?v=2">
+    <img src="https://raw.githubusercontent.com/sky-bai/sky-bai/main/assets/profile-hero-light.svg?v=2" alt="Sky Bai — systems, edge experiments and field notes" width="100%">
   </picture>
 </p>
 
